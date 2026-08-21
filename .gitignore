@@ -1,1 +1,11 @@
-node_modules
+# Fichier de configuration locale
+config.local.js
+
+# Dossier des dépendances
+node_modules/
+
+# Fichiers de log
+*.log
+
+# Fichiers système macOS
+.DS_Store
