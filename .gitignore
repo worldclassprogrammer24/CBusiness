@@ -1,11 +1,35 @@
-# Fichier de configuration locale
-config.local.js
+# Dépendances
+node_modules/  
+npm-debug.log  
+yarn-error.log  
+package-lock.json  # Optionnel, selon la politique de l'équipe
 
-# Dossier des dépendances
-node_modules/
+# Build
+dist/  
+build/  
+out/
 
-# Fichiers de log
-*.log
+# Cache
+.npm/
+.eslintcache
+.cache/
 
-# Fichiers système macOS
+# Variables d'environnement
+.env
+.env.local
+
+# Fichiers de configuration IDE
+.vscode/
+.idea/
+
+# Fichiers système
 .DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Tests
+coverage/
+.nyc_output/
