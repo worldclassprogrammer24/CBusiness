@@ -1,35 +1,36 @@
 # Dépendances
 node_modules/  
-npm-debug.log  
-yarn-error.log  
-package-lock.json  # Optionnel, selon la politique de l'équipe
+vendor/
 
-# Build
+# Build / Compilation
 dist/  
 build/  
-out/
+public/build/
 
 # Cache
-.npm/
-.eslintcache
 .cache/
+.tmp/
 
 # Variables d'environnement
 .env
 .env.local
-
-# Fichiers de configuration IDE
-.vscode/
-.idea/
-
-# Fichiers système
-.DS_Store
-Thumbs.db
+.env.*.local
 
 # Logs
 *.log
 logs/
 
-# Tests
-coverage/
-.nyc_output/
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Fichiers système
+.DS_Store
+Thumbs.db  
+desktop.ini
+
+# Fichiers temporaires
+*.swp
+*.swo
+*~
